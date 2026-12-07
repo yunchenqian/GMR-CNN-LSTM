@@ -6,7 +6,7 @@ This project develops an image-based deep learning framework for short-term regi
 
 If this project is helpful to your research, please cite :
 
-> Qian, Y. et al. (2025). Image-based prediction of public charging coincidence for flexible grid dispatch. Renewable Energy. [Under review]
+> Qian, Y., Long, R., Chen, H., Zhou, J., Huang, Z., & Wang, X. (2026). Image-based prediction of public charging coincidence for flexible grid dispatch. Renewable Energy, 126718.
 
 
 ## Data Description
